@@ -4,12 +4,12 @@
 
 # Umar Arif Rana
 
-**Umar Arif Rana (Umar Arif)** — Web & Mobile Developer from Sahiwal, Punjab, Pakistan. BS Software Engineering student at Riphah International University Sahiwal. I build live products with React, Flutter and Firebase: [NeighborMart](https://neighbormart-7eff0.web.app) and a [3D portfolio city](https://umararifrana.web.app/world/).
+**Umar Arif Rana (Umar Arif)** — Web + Flutter Developer, growing into Cyber Security & AI, from Sahiwal, Punjab, Pakistan. BS Software Engineering student at Riphah International University Sahiwal. I build live products with React, Flutter and Firebase: [NeighborMart](https://neighbormart-7eff0.web.app), [JustMade](https://justmade.web.app), PaperPilot, and a [3D portfolio city](https://umararifrana.web.app/world/).
 
 🌐 Portfolio: **[umararifrana.web.app](https://umararifrana.web.app)** · 👋 About: **[Who is Umar Arif?](https://umararifrana.web.app/about-umar-arif/)** · 💼 LinkedIn: **[umar-arif-rana](https://www.linkedin.com/in/umar-arif-rana-36118a382/)** · 📸 Instagram: **[@umar_arif_rana_25](https://www.instagram.com/umar_arif_rana_25/)**
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1200&center=true&vCenter=true&width=560&lines=Software+Engineering+Student;Web+%26+Mobile+Developer;Flutter+%7C+React+%7C+Python;Future+AI+Engineer" alt="Typing intro" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1200&center=true&vCenter=true&width=560&lines=Software+Engineering+Student;Web+%2B+Flutter+Developer;Cyber+Security+%26+AI;Building+NeighborMart+%7C+JustMade+%7C+PaperPilot" alt="Typing intro" />
 </p>
 
 <p align="center">
@@ -29,10 +29,9 @@
 
 - 🎓 Software Engineering student at **Riphah International University, Sahiwal**
 - 📱 I build **web and mobile apps** — full-stack web + Flutter
-- 🔭 Currently building **NeighborMart**, a live marketplace to borrow, rent, buy and sell — made in Pakistan, for everyone
+- 🔭 Building **NeighborMart** (live marketplace — for the whole world, and Pakistan specially), **JustMade** (design your house in 3D, physics warnings) and **PaperPilot** (offline-first AI Study OS)
 - 💼 Completed an IT internship at **Artistic Milliners** — built a web scraper that collects 580+ product reviews at zero running cost
-- 🌱 Currently learning **AI and how to build with AI agents**
-- 🎯 Goal: become an **AI Engineer**
+- 🛡️ Direction: **cyber security expert + AI engineer** alongside web/mobile — defensive, ethical security and AI that solves real problems
 - 🌐 Portfolio: **[umararifrana.web.app](https://umararifrana.web.app)** · 👋 About: **[Who is Umar Arif?](https://umararifrana.web.app/about-umar-arif/)**
 
 <br clear="right" />
@@ -51,11 +50,13 @@
 
 | Project | What it is | Links |
 |---|---|---|
-| **NeighborMart** | Marketplace made in Pakistan, for everyone — borrow, rent, buy or sell items, vehicles, properties and venues | [Live site](https://neighbormart-7eff0.web.app) • [Code](https://github.com/umararifrana/neighbormart) |
-| **Target Reviews Scraper** | Python/Flask tool from my Artistic Milliners internship — pulls 580+ Target.com reviews for free | [Code](https://github.com/umararifrana/target-reviews-scraper) |
-| **Dental Clinic** | Clinic website built with React + Django | [Code](https://github.com/umararifrana/Dental-Clinic) |
-| **Rope Portfolio** | My portfolio with a 3D guide character that follows you down the page | [Live site](https://umararifrana.web.app) • [Code](https://github.com/umararifrana/rope-portfolio) |
-
+| **NeighborMart** | Marketplace for the whole world, and Pakistan specially — borrow, rent, buy or sell items, vehicles, properties and arenas; Stores & Showrooms, trust score, AI camera/Smart Search | [Live site](https://neighbormart-7eff0.web.app) • [Code](https://github.com/umararifrana/neighbormart) |
+| **JustMade** | Design your house from scratch in 3D — AI suggestions, physics/safety warnings, cost estimate (Pakistan marla/PKR) | [Live site](https://justmade.web.app) |
+| **PaperPilot** | Offline-first Flutter document toolkit + AI Study OS — auto-organize by subject, scan/convert, AI notes, quiz and viva | [Code](https://github.com/umararifrana/paperpilot) |
+| **HomeSplit** | Shared-living expense splitter built at the Riphah Computing Challenge Cup (RC3) | [Project page](https://umararifrana.web.app/projects/homesplit/) |
+| **SmileCare Dental Clinic** | Full-stack React + Django clinic website with services, dentists and booking | [Live site](https://smilecare-dental-clinic.web.app) • [Code](https://github.com/umararifrana/Dental-Clinic) |
+| **Target Reviews Scraper** | Python/Flask web scraper from my Artistic Milliners IT internship — API-first, zero running cost | [Code](https://github.com/umararifrana/target-reviews-scraper) |
+| **Rope Portfolio + 3D World** | Space-themed portfolio and a walkable 3D city with project buildings | [Live site](https://umararifrana.web.app) • [3D World](https://umararifrana.web.app/world/) • [Code](https://github.com/umararifrana/rope-portfolio) |
 ---
 
 ### 📊 GitHub Stats
